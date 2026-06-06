@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coverage generated="1780780400875" clover="3.2.0">
+  <project timestamp="1780780400876" name="All files">
+    <metrics statements="18" coveredstatements="18" conditionals="19" coveredconditionals="19" methods="3" coveredmethods="3" elements="40" coveredelements="40" complexity="0" loc="18" ncloc="18" packages="1" files="2" classes="2"/>
+    <file name="DiscountService.js" path="C:\Users\maria\lab-jest-engine\src\DiscountService.js">
+      <metrics statements="8" coveredstatements="8" conditionals="13" coveredconditionals="13" methods="1" coveredmethods="1"/>
+      <line num="3" count="12" type="cond" truecount="5" falsecount="0"/>
+      <line num="4" count="5" type="stmt"/>
+      <line num="6" count="7" type="cond" truecount="2" falsecount="0"/>
+      <line num="7" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="9" count="5" type="cond" truecount="2" falsecount="0"/>
+      <line num="10" count="4" type="cond" truecount="2" falsecount="0"/>
+      <line num="12" count="1" type="stmt"/>
+      <line num="15" count="1" type="stmt"/>
+    </file>
+    <file name="OrderProcessor.js" path="C:\Users\maria\lab-jest-engine\src\OrderProcessor.js">
+      <metrics statements="10" coveredstatements="10" conditionals="6" coveredconditionals="6" methods="2" coveredmethods="2"/>
+      <line num="3" count="5" type="stmt"/>
+      <line num="4" count="5" type="stmt"/>
+      <line num="7" count="5" type="cond" truecount="4" falsecount="0"/>
+      <line num="8" count="3" type="stmt"/>
+      <line num="9" count="2" type="cond" truecount="2" falsecount="0"/>
+      <line num="10" count="1" type="stmt"/>
+      <line num="11" count="1" type="stmt"/>
+      <line num="13" count="1" type="stmt"/>
+      <line num="14" count="1" type="stmt"/>
+      <line num="18" count="1" type="stmt"/>
+    </file>
+  </project>
+</coverage>
